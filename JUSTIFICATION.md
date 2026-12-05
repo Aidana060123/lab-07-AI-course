@@ -84,7 +84,7 @@ and the stakes justify them; otherwise a simple order-up-to rule with its level 
 used and Q-learning becomes the candidate. If the fee is zero and the manager can only simulate, the sweep is as
 good as value iteration (regret 0.0 on the lecture shop) and the simplest. If the fee is large, the sweep loses
 more (Part 4a), so the case for a model-based or learning route strengthens. If the budget is below a few thousand
-days, Q-learning's mean regret (844.1 at 1,000 days) is worse than the sweep's (370.9).
+days, Q-learning's mean regret (844.1 at 1,000 days) is worse than the sweep's (370.9). Note that at the 1,000- and 3,000-day budgets the sweep actually used 2,200 days, so those rows are not exact equal-days comparisons.
 
 ## 5. What this comparison cannot settle
 
