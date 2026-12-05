@@ -3,7 +3,7 @@
 ## 1. What was held identical
 
 Three functions were written in the notebook: `bellman_backup` (value iteration), `epsilon_greedy` and `q_update`
-(Q-learning). They were written by Claude, not by me (see section 6). The shop, the drivers, `score_policy` and
+(Q-learning). I wrote them myself; Claude helped me find and understand errors (see section 6). The shop, the drivers, `score_policy` and
 the checks were supplied. `check_bellman_backup` and `check_q_learning` both passed (printed: "all three tests
 passed" and "all tests passed"). The first tests that the backup equals the expected reward at v = 0, reward + γ·c
 at v = c, and the demand-weighted average for a lumpy v. The second tests that the choice never returns an order
